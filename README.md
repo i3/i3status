@@ -25,6 +25,11 @@ On debian-based systems, the following line will install all requirements:
 apt-get install autoconf libconfuse-dev libyajl-dev libasound2-dev libiw-dev asciidoc libpulse-dev libnl-genl-3-dev meson
 ```
 
+On openSUSE, the following line will install all requirements:
+```bash
+zypper install autoconf libconfuse-devel libyajl-devel alsa-devel libiw-devel asciidoc libpulse-devel libnl3-devel meson
+```
+
 ## Upstream
 
 i3status is developed at https://github.com/i3/i3status
